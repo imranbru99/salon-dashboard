@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#eef1f6"/>
+<rect x="0" y="0" width="1440" height="96" rx="0" fill="#ffffff"/>
+<circle cx="40" cy="48" r="14" fill="#14532d"/>
+<text x="68" y="44" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Juniperfield</text>
+<text x="68" y="68" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Salon Dashboard</text>
+<text x="1400" y="54" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Bangkok · THB</text>
+<text x="36" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">BOOKED</text>
+<text x="328" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">3</text>
+<rect x="28" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="50" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hana Suzuki</text>
+<text x="50" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Service</text>
+<text x="50" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,474</text>
+<text x="50" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="28" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Kenji Sato</text>
+<text x="50" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="50" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,498</text>
+<text x="50" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="28" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mei Suzuki</text>
+<text x="50" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="50" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,522</text>
+<text x="50" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="28" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="28" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="50" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sora Sato</text>
+<text x="50" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="50" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,546</text>
+<text x="50" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<text x="388" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">IN CHAIR</text>
+<text x="680" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">4</text>
+<rect x="380" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="402" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Minh Suzuki</text>
+<text x="402" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Account</text>
+<text x="402" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,485</text>
+<text x="402" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="380" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Aya Sato</text>
+<text x="402" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="402" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,509</text>
+<text x="402" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="380" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Wei Suzuki</text>
+<text x="402" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="402" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,533</text>
+<text x="402" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="380" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="380" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="402" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Haruto Sato</text>
+<text x="402" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="402" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,557</text>
+<text x="402" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<text x="740" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">DONE</text>
+<text x="1032" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">5</text>
+<rect x="732" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="754" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Linh Suzuki</text>
+<text x="754" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Payer</text>
+<text x="754" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,496</text>
+<text x="754" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="732" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Jiwoo Sato</text>
+<text x="754" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="754" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,520</text>
+<text x="754" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="732" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">An Suzuki</text>
+<text x="754" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="754" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,544</text>
+<text x="754" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="732" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="732" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="754" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Riku Sato</text>
+<text x="754" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Location</text>
+<text x="754" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,568</text>
+<text x="754" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<text x="1092" y="140" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="start">LATE</text>
+<text x="1384" y="140" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" text-anchor="end">6</text>
+<rect x="1084" y="164" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="164" width="6" height="152" rx="3" fill="#14532d"/>
+<text x="1106" y="200" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Hana Suzuki</text>
+<text x="1106" y="228" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Role title</text>
+<text x="1106" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,507</text>
+<text x="1106" y="298" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="1084" y="332" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="332" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="368" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Kenji Sato</text>
+<text x="1106" y="396" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Item</text>
+<text x="1106" y="444" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,531</text>
+<text x="1106" y="466" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="1084" y="500" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="500" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="536" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Mei Suzuki</text>
+<text x="1106" y="564" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Location</text>
+<text x="1106" y="612" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,555</text>
+<text x="1106" y="634" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+<rect x="1084" y="668" width="332" height="152" rx="18" fill="#ffffff"/>
+<rect x="1084" y="668" width="6" height="152" rx="3" fill="#bdcfc4"/>
+<text x="1106" y="704" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Sora Sato</text>
+<text x="1106" y="732" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="500" text-anchor="start">Service</text>
+<text x="1106" y="780" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">฿3,579</text>
+<text x="1106" y="802" fill="#14532d" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" text-anchor="start">Bangkok</text>
+</svg>
